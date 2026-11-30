@@ -87,7 +87,7 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,cpp,c,python,javascript,typescript&theme=light" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript&theme=light" alt="Programming Languages"/>
 
 ### Frontend Development
 
