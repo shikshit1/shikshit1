@@ -22,13 +22,7 @@
 <br/>
 
 <a href="https://github.com/shikshit1">
-<img src="https://img.shields.io/github/followers/shikshit1?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1A1A" alt="Followers"/>
-</a>
 <a href="https://github.com/shikshit1?tab=repositories">
-<img src="https://img.shields.io/github/stars/shikshit1?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1A1A" alt="Stars"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=shikshit1&label=Profile+Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
-
 <br/><br/>
 
 📍 Jaipur, Rajasthan, India
