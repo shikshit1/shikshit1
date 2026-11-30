@@ -21,10 +21,6 @@
 
 <br/>
 
-<a href="https://github.com/shikshit1">
-<a href="https://github.com/shikshit1?tab=repositories">
-<br/><br/>
-
 📍 Jaipur, Rajasthan, India
 
 </div>
