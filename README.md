@@ -264,7 +264,7 @@ Enable GitHub Actions and workflow permissions.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[https://www.linkedin.com/in/shikshitkhandelwal12/?utm_source=chatgpt.com]/">
+<a href="https://www.linkedin.com/in/shikshitkhandelwal12/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
