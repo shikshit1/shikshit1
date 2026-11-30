@@ -111,10 +111,6 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shikshit1&show_icons=true&hide_border=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=808080&bg_color=00000000" alt="GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shikshit1&layout=compact&hide_border=true&title_color=EF93C4&text_color=808080&bg_color=00000000" alt="Top Languages"/>
-
 <br/><br/>
 
 <img width="80%" src="https://streak-stats.demolab.com?user=shikshit1&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=FF69B4&sideLabels=EF93C4&dates=808080&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak"/>
