@@ -264,7 +264,7 @@ Enable GitHub Actions and workflow permissions.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+<a href="https://www.linkedin.com/in/[https://www.linkedin.com/in/shikshitkhandelwal12/]/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
@@ -272,11 +272,11 @@ Enable GitHub Actions and workflow permissions.
 <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
 </a>
 
-<a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
+<a href="https://www.instagram.com/[shikshit_20]/">
 <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<a href="mailto:[YOUR_EMAIL]">
+<a href="mailto:[shikshitkhandelwal456@gmail.com]">
 <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
