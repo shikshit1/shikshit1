@@ -216,7 +216,7 @@ Enable GitHub Actions and workflow permissions.
 
 <br/>
 
-**Made with 💗 by Shikshit Khandelwal**
+  Made with 💗 by Shikshit Khandelwal
 
 </div>
 
