@@ -40,8 +40,7 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
 
 - 🎓 B.Tech CSE (AI & DS) — JECRC University
 - 📊 CGPA: **8.23**
-- 💻 Full Stack & Backend Developer
-- ☕ Primary programming language: **Java**
+- 💻 Full Stack Developer
 - 🌱 Currently strengthening Java, DSA and problem-solving.
 - 🚀 Building full-stack applications using the MERN stack.
 - 🧠 Interested in Software Engineering.
