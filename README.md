@@ -6,6 +6,7 @@
 <!-- Header Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=200&section=header&text=SHIKSHIT%20KHANDELWAL&fontSize=40&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" />
+</picture
 </p>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
