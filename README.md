@@ -221,21 +221,15 @@ Enable GitHub Actions and workflow permissions.
 
 ### 💗 Thanks for visiting my GitHub profile!
 
-**If you find my projects interesting, don't forget to leave a ⭐**
+**If you like my work, don't forget to leave a ⭐**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=500&lines=Keep+Learning+%F0%9F%8C%B8;Keep+Building+%F0%9F%92%BB;Keep+Growing+%F0%9F%9A%80" alt="Footer Animation"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=550&lines=Keep+Learning+%F0%9F%8C%B8;Keep+Building+%F0%9F%92%BB;Keep+Solving+%F0%9F%A7%A0;Keep+Growing+%F0%9F%9A%80" alt="Footer Typing SVG"/>
-
-<br/>
-
-  Made with 💗 by Shikshit Khandelwal
+**Made with 💗 by Shikshit Khandelwal**
 
 </div>
 
-<!-- Waving Footer -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=130&section=footer">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=130&section=footer">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=130&section=footer" width="100%" alt="Footer Banner"/>
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=100&section=footer" width="100%" alt="Pink Footer"/>
+
