@@ -110,7 +110,11 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
 <h2 align="center">🌷 Contribution Activity</h2>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shikshit1&bg_color=0d1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=shikshit1&bg_color=0d1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true"
+    width="100%"
+    alt="Shikshit's Contribution Activity"
+  />
 </div>
 
 ---
