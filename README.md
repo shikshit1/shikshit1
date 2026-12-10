@@ -107,16 +107,15 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
 ---
 
 <!-- Contribution Graph -->
-<h2 align="center">🌷 Contribution Activity</h2>
+<h2 align="center">🌷 My GitHub Contributions</h2>
 
-<div align="center">
+<p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=shikshit1&bg_color=0d1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true"
+    src="https://ghchart.rshah.org/FF69B4/shikshit1"
+    alt="Shikshit's GitHub Contributions"
     width="100%"
-    alt="Shikshit's Contribution Activity"
   />
-</div>
-
+</p>
 ---
 
 <!-- Contribution Snake -->
