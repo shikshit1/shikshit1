@@ -105,13 +105,6 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
 </div>
 
 ---
-
-<!-- Contribution Graph -->
-<h2 align="center">🌷 My GitHub Contributions</h2>
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/FF69B4/shikshit1"
   
 
 
