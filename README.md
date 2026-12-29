@@ -116,7 +116,7 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
     width="100%"
   />
 </p>
----
+
 
 <!-- Contribution Snake -->
 <h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
