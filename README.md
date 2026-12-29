@@ -112,8 +112,7 @@ I'm a third-year **B.Tech Computer Science and Engineering student**, specializi
 <p align="center">
   <img
     src="https://ghchart.rshah.org/FF69B4/shikshit1"
-    alt="Shikshit's GitHub Contributions"
-    width="100%
+    alt="Shikshit's GitHub Contribu
 
 
 <!-- Contribution Snake -->
